@@ -1,0 +1,24 @@
+Here is your requirements.txt file for the project 👇
+
+requirements libraries
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+scipy
+jupyter
+notebook
+ipykernel
+
+📌 Optional (for advanced features)
+
+If you want to improve your project later, you can also add:
+
+xgboost
+streamlit
+flask
+plotly
+
+🚀 Install all libraries
